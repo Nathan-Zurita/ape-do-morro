@@ -71,9 +71,7 @@ onUnmounted(() => {
         <h1 id="titulo">Seu apê na <em>Praia do Morro.</em></h1>
         <p><strong>A duas quadras da beira da praia.</strong> Saia a pé do apê e chegue à orla da Praia do Morro.</p>
         <div class="hero-actions">
-          <a class="button button-outline hero-apartment" href="#espaco">
-            Conhecer o apartamento <IconGlyph name="down" />
-          </a>
+          <a class="hero-apartment" href="#espaco">Conhecer o apartamento</a>
           <a class="coast-watch" :href="videoUrl(beachVideo)" target="_blank" rel="noopener noreferrer" @click="emit('watch-video', beachVideo, $event)">
             <span><IconGlyph name="play" /></span> Prévia da praia
           </a>

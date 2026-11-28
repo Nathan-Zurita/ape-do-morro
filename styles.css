@@ -103,10 +103,12 @@ h3 { font-family: var(--display); }
 .coast-copy p { max-width: 42ch; margin-top: 22px; color: var(--light); font-weight: 600; }
 .coast-copy p strong { color: var(--sun); font-weight: 800; }
 .hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; margin-top: 23px; }
-.coast-watch { display: inline-flex; align-items: center; gap: 9px; min-height: 44px; font-size: .88rem; font-weight: 800; text-decoration: none; }
+.hero-apartment, .coast-watch { display: inline-flex; align-items: center; min-height: 44px; font-size: .88rem; font-weight: 800; }
+.hero-apartment { white-space: nowrap; text-decoration-thickness: 1px; }
+.coast-watch { gap: 9px; text-decoration: none; }
 .coast-watch span { display: grid; width: 29px; height: 29px; place-items: center; border: 1px solid currentColor; border-radius: 50%; }
 .coast-watch .icon { width: 15px; height: 15px; }
-.coast-watch:hover { color: var(--sun); text-decoration: underline; }
+.hero-apartment:hover, .coast-watch:hover { color: var(--sun); text-decoration: underline; }
 .coast-postcard { display: none; justify-self: end; width: min(100%,260px); padding: 7px; border-radius: 13px; background: var(--paper); color: var(--ink); box-shadow: 0 12px 30px #051e2980; }
 @media (min-width: 681px) {
   .coast-postcard { display: grid; }
@@ -354,13 +356,21 @@ body:has(.coast-video[open]) { overflow: hidden; }
 .gallery-tile:hover img { transform: scale(1.06); }
 .gallery-expand { position: absolute; bottom: 13px; right: 13px; display: grid; width: 36px; height: 36px; place-items: center; border-radius: 50%; background: var(--sun); color: var(--ocean); }
 
-.reservation { display: grid; grid-template-columns: 1.1fr .9fr; margin-bottom: clamp(64px, 8vw, 110px); overflow: hidden; border-radius: 16px; background: var(--sun); }
-.reservation-copy { align-self: center; padding: clamp(32px, 6.1vw, 85px); }
-.reservation-copy h2 { font-size: clamp(3.1rem, 5.6vw, 5.5rem); }
+.reservation { display: grid; grid-template-columns: minmax(0, 1fr); margin-bottom: clamp(64px, 8vw, 110px); border-radius: 16px; background: var(--sun); }
+.reservation-copy { display: grid; justify-items: center; align-self: center; padding: 32px 20px 26px; text-align: center; }
+.reservation-copy h2 { font-size: clamp(2.6rem, 12vw, 4.5rem); }
 .reservation-copy h2 em { display: block; margin-top: .12em; color: var(--ocean); }
-.reservation-copy p { margin-top: 20px; max-width: 35ch; color: #35454a; }
-.reservation-copy .button { margin-top: 23px; }
-.reservation-figure img { width: 100%; height: 100%; min-height: 360px; max-height: 520px; object-fit: cover; object-position: 50% 77%; background: #d3c4b2; }
+.reservation-copy p { margin-top: 16px; max-width: 32ch; color: var(--ocean); }
+.reservation-copy .button { justify-content: center; width: min(100%, 304px); margin-top: 20px; }
+.reservation-figure { position: relative; aspect-ratio: 1.35; margin: 0 10px 10px; overflow: hidden; border-radius: 11px; background: #d3c4b2; }
+.reservation-figure img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 83%; }
+@media (min-width: 681px) {
+  .reservation { grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr); }
+  .reservation-copy { justify-items: start; padding: clamp(32px, 6vw, 85px); text-align: left; }
+  .reservation-copy h2 { font-size: clamp(2.85rem, 5.6vw, 5.5rem); }
+  .reservation-copy .button { width: auto; }
+  .reservation-figure { min-height: clamp(360px, 37vw, 490px); aspect-ratio: auto; margin: 10px 10px 10px 0; }
+}
 .site-footer { border-top: 1px solid var(--line); }
 .footer-inner { min-height: 76px; font-size: .85rem; font-weight: 800; }
 .footer-inner a { gap: 9px; }
@@ -395,12 +405,11 @@ body:has(.coast-video[open]) { overflow: hidden; }
   .coast-hero-inner { position: relative; display: grid; grid-template-columns: 1fr; gap: 19px; margin-top: -32px; padding-block: 0 23px; }
   .coast-copy h1 { font-size: clamp(3.22rem,12vw,5rem); }
   .coast-copy p { margin-top: 15px; font-size: .93rem; }
-  .hero-actions { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 9px; margin-top: 18px; }
-  .hero-actions .button, .coast-watch { justify-content: center; min-height: 48px; padding-inline: 8px; font-size: .78rem; text-align: center; }
-  .hero-actions .hero-apartment { gap: 6px; }
+  .hero-actions { justify-content: space-between; gap: 8px; margin-top: 18px; }
+  .hero-apartment, .coast-watch { font-size: clamp(.75rem, 3.3vw, .88rem); }
   .coast-watch { gap: 5px; }
   .coast-watch span { flex: none; width: 24px; height: 24px; }
-  .hero-booking { grid-column: 1 / -1; }
+  .hero-booking { flex-basis: 100%; justify-content: center; min-height: 48px; font-size: .78rem; }
   .destination-lead { grid-template-columns: 1fr; gap: 15px; }
   .destination-tabs button { min-height: 64px; padding: 8px 4px; font-size: .76rem; text-align: center; }
   .destination-tabs button small { font-size: .66rem; }
@@ -439,9 +448,6 @@ body:has(.coast-video[open]) { overflow: hidden; }
   .gallery-tile-main { grid-column: span 2; grid-row: auto; }
   .gallery-tile { border-radius: 10px; }
   .gallery-expand { right: 7px; bottom: 7px; }
-  .reservation { grid-template-columns: 1fr; }
-  .reservation-copy { padding: 28px 19px 33px; }
-  .reservation-figure img { min-height: 0; aspect-ratio: 1.24; }
 }
 
 @media (max-width: 360px) {

@@ -198,7 +198,7 @@ onUnmounted(() => {
     <section class="reservation wrap" id="reserva" aria-labelledby="titulo-reserva">
       <div class="reservation-copy">
         <h2 id="titulo-reserva">Que tal uns <em>dias de mar?</em></h2>
-        <p>Escolha suas datas e confira a disponibilidade do apê.</p>
+        <p>Fique a duas quadras da praia. Consulte as datas disponíveis no Airbnb.</p>
         <a class="button button-dark" :href="listingUrl" target="_blank" rel="noopener noreferrer">Ver datas no Airbnb <IconGlyph name="out" /></a>
       </div>
       <figure class="reservation-figure">

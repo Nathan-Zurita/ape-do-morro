@@ -384,6 +384,15 @@ body:has(.coast-video[open]) { overflow: hidden; }
   .touch-hint { display: block; margin-top: 4px; }
 }
 
+@media (hover: none) and (pointer: coarse) {
+  html { touch-action: pan-x pan-y; }
+  .reel-window.is-enhanced .reel-track, .tour-view { touch-action: pan-y; }
+
+  @supports (-webkit-touch-callout: none) {
+    html { touch-action: manipulation; }
+  }
+}
+
 @media (max-width: 910px) {
   .reel-slide { flex-basis: 34%; }
   .tour-layout { grid-template-columns: minmax(0, 1.85fr) minmax(225px, .85fr); }

@@ -1,0 +1,408 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-28T01:48:41.942Z",
+  "title": "Apê do Morro",
+  "extensions": {
+    "colorMeta": {
+      "sol": {
+        "role": "primary",
+        "displayName": "Dourado claro",
+        "tonalRamp": [
+          "oklch(15% 0.025 79.8)",
+          "oklch(26% 0.048 79.8)",
+          "oklch(38% 0.070 79.8)",
+          "oklch(50% 0.088 79.8)",
+          "oklch(62% 0.088 79.8)",
+          "oklch(74% 0.073 79.8)",
+          "oklch(86% 0.048 79.8)",
+          "oklch(95% 0.019 79.8)"
+        ]
+      },
+      "sol-hover": {
+        "role": "primary",
+        "displayName": "Dourado iluminado",
+        "tonalRamp": [
+          "oklch(15% 0.016 82.0)",
+          "oklch(26% 0.032 82.0)",
+          "oklch(38% 0.047 82.0)",
+          "oklch(50% 0.059 82.0)",
+          "oklch(62% 0.059 82.0)",
+          "oklch(74% 0.049 82.0)",
+          "oklch(86% 0.032 82.0)",
+          "oklch(95% 0.013 82.0)"
+        ]
+      },
+      "oceano": {
+        "role": "secondary",
+        "displayName": "Azul-oceano",
+        "tonalRamp": [
+          "oklch(15% 0.013 229.1)",
+          "oklch(26% 0.026 229.1)",
+          "oklch(38% 0.037 229.1)",
+          "oklch(50% 0.047 229.1)",
+          "oklch(62% 0.047 229.1)",
+          "oklch(74% 0.039 229.1)",
+          "oklch(86% 0.026 229.1)",
+          "oklch(95% 0.010 229.1)"
+        ]
+      },
+      "lagoa": {
+        "role": "secondary",
+        "displayName": "Azul-lagoa",
+        "tonalRamp": [
+          "oklch(15% 0.016 226.2)",
+          "oklch(26% 0.031 226.2)",
+          "oklch(38% 0.046 226.2)",
+          "oklch(50% 0.057 226.2)",
+          "oklch(62% 0.057 226.2)",
+          "oklch(74% 0.047 226.2)",
+          "oklch(86% 0.031 226.2)",
+          "oklch(95% 0.013 226.2)"
+        ]
+      },
+      "foco": {
+        "role": "tertiary",
+        "displayName": "Azul-petróleo",
+        "tonalRamp": [
+          "oklch(15% 0.023 213.1)",
+          "oklch(26% 0.045 213.1)",
+          "oklch(38% 0.066 213.1)",
+          "oklch(50% 0.082 213.1)",
+          "oklch(62% 0.082 213.1)",
+          "oklch(74% 0.068 213.1)",
+          "oklch(86% 0.045 213.1)",
+          "oklch(95% 0.018 213.1)"
+        ]
+      },
+      "argila": {
+        "role": "tertiary",
+        "displayName": "Argila",
+        "tonalRamp": [
+          "oklch(15% 0.021 43.4)",
+          "oklch(26% 0.041 43.4)",
+          "oklch(38% 0.060 43.4)",
+          "oklch(50% 0.075 43.4)",
+          "oklch(62% 0.075 43.4)",
+          "oklch(74% 0.062 43.4)",
+          "oklch(86% 0.041 43.4)",
+          "oklch(95% 0.016 43.4)"
+        ]
+      },
+      "linho": {
+        "role": "neutral",
+        "displayName": "Linho",
+        "tonalRamp": [
+          "oklch(15% 0.004 84.6)",
+          "oklch(26% 0.008 84.6)",
+          "oklch(38% 0.011 84.6)",
+          "oklch(50% 0.014 84.6)",
+          "oklch(62% 0.014 84.6)",
+          "oklch(74% 0.012 84.6)",
+          "oklch(86% 0.008 84.6)",
+          "oklch(95% 0.003 84.6)"
+        ]
+      },
+      "tinta": {
+        "role": "neutral",
+        "displayName": "Tinta azul-escura",
+        "tonalRamp": [
+          "oklch(15% 0.011 222.0)",
+          "oklch(26% 0.022 222.0)",
+          "oklch(38% 0.032 222.0)",
+          "oklch(50% 0.041 222.0)",
+          "oklch(62% 0.041 222.0)",
+          "oklch(74% 0.034 222.0)",
+          "oklch(86% 0.022 222.0)",
+          "oklch(95% 0.009 222.0)"
+        ]
+      },
+      "tinta-suave": {
+        "role": "neutral",
+        "displayName": "Tinta suave",
+        "tonalRamp": [
+          "oklch(15% 0.006 205.7)",
+          "oklch(26% 0.011 205.7)",
+          "oklch(38% 0.016 205.7)",
+          "oklch(50% 0.020 205.7)",
+          "oklch(62% 0.020 205.7)",
+          "oklch(74% 0.017 205.7)",
+          "oklch(86% 0.011 205.7)",
+          "oklch(95% 0.004 205.7)"
+        ]
+      },
+      "linha-clara": {
+        "role": "neutral",
+        "displayName": "Linha sobre linho",
+        "tonalRamp": [
+          "oklch(15% 0.006 80.7)",
+          "oklch(26% 0.013 80.7)",
+          "oklch(38% 0.018 80.7)",
+          "oklch(50% 0.023 80.7)",
+          "oklch(62% 0.023 80.7)",
+          "oklch(74% 0.019 80.7)",
+          "oklch(86% 0.013 80.7)",
+          "oklch(95% 0.005 80.7)"
+        ]
+      },
+      "marfim": {
+        "role": "neutral",
+        "displayName": "Marfim",
+        "tonalRamp": [
+          "oklch(15% 0.005 88.0)",
+          "oklch(26% 0.009 88.0)",
+          "oklch(38% 0.013 88.0)",
+          "oklch(50% 0.017 88.0)",
+          "oklch(62% 0.017 88.0)",
+          "oklch(74% 0.014 88.0)",
+          "oklch(86% 0.009 88.0)",
+          "oklch(95% 0.004 88.0)"
+        ]
+      },
+      "nevoa": {
+        "role": "neutral",
+        "displayName": "Névoa",
+        "tonalRamp": [
+          "oklch(15% 0.006 210.4)",
+          "oklch(26% 0.013 210.4)",
+          "oklch(38% 0.018 210.4)",
+          "oklch(50% 0.023 210.4)",
+          "oklch(62% 0.023 210.4)",
+          "oklch(74% 0.019 210.4)",
+          "oklch(86% 0.013 210.4)",
+          "oklch(95% 0.005 210.4)"
+        ]
+      },
+      "linha-escura": {
+        "role": "neutral",
+        "displayName": "Linha sobre oceano",
+        "tonalRamp": [
+          "oklch(15% 0.013 225.8)",
+          "oklch(26% 0.026 225.8)",
+          "oklch(38% 0.038 225.8)",
+          "oklch(50% 0.047 225.8)",
+          "oklch(62% 0.047 225.8)",
+          "oklch(74% 0.039 225.8)",
+          "oklch(86% 0.026 225.8)",
+          "oklch(95% 0.010 225.8)"
+        ]
+      },
+      "painel-regiao": {
+        "role": "neutral",
+        "displayName": "Verde-água claro",
+        "tonalRamp": [
+          "oklch(15% 0.003 184.1)",
+          "oklch(26% 0.007 184.1)",
+          "oklch(38% 0.010 184.1)",
+          "oklch(50% 0.012 184.1)",
+          "oklch(62% 0.012 184.1)",
+          "oklch(74% 0.010 184.1)",
+          "oklch(86% 0.007 184.1)",
+          "oklch(95% 0.003 184.1)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Abertura",
+        "purpose": "Título sobre a foto de praia ou do apê."
+      },
+      "headline": {
+        "displayName": "Título de seção",
+        "purpose": "Entrada de cada seção, com ênfase em itálico."
+      },
+      "title": {
+        "displayName": "Nome do destino",
+        "purpose": "Título dentro de cada painel do guia da região."
+      },
+      "body": {
+        "displayName": "Texto corrido",
+        "purpose": "Descrições e informações de contexto."
+      },
+      "action": {
+        "displayName": "Ação",
+        "purpose": "Rótulo dos botões textuais principais."
+      }
+    },
+    "shadows": [
+      {
+        "name": "cartao-abertura",
+        "value": "0 12px 30px #051e2980",
+        "purpose": "Eleva o cartão sobre a foto da abertura."
+      },
+      {
+        "name": "ponto-passagem",
+        "value": "0 2px 9px #061c2780",
+        "purpose": "Mantém o marcador legível sobre a foto."
+      },
+      {
+        "name": "ponto-foco",
+        "value": "0 0 0 7px #082b39",
+        "purpose": "Reforça o anel claro do marcador focado."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease",
+        "value": "cubic-bezier(.2,.75,.24,1)",
+        "purpose": "Curva das transições de fotografia e dos cartões."
+      },
+      {
+        "name": "troca-abertura",
+        "value": "opacity 620ms, transform 700ms",
+        "purpose": "Dissolução e mudança leve de escala entre praia e apê."
+      },
+      {
+        "name": "entrada-abertura",
+        "value": "0.76s, power3.out",
+        "purpose": "GSAP introduz o texto em sequência com intervalos de 0.085 s."
+      },
+      {
+        "name": "paralaxe-abertura",
+        "value": "scale 1.075 → 1.1, yPercent 0 → 3",
+        "purpose": "ScrollTrigger acompanha a rolagem do início ao fim da abertura a partir de 780 px."
+      },
+      {
+        "name": "troca-destino",
+        "value": "430ms",
+        "purpose": "A foto do passeio retorna à opacidade e à escala de repouso na seleção."
+      },
+      {
+        "name": "aproximacoes",
+        "value": "450ms carrossel, 500ms galeria",
+        "purpose": "Aproximação sutil das fotos com ponteiro ou foco no carrossel."
+      },
+      {
+        "name": "preferencia-de-movimento",
+        "value": "prefers-reduced-motion: reduce",
+        "purpose": "Suprime transições de foto, paralaxe e pulsação e torna imediatas as mudanças de navegação."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "compacto",
+        "value": "360px"
+      },
+      {
+        "name": "celular",
+        "value": "680px"
+      },
+      {
+        "name": "paralaxe",
+        "value": "780px"
+      },
+      {
+        "name": "tablet",
+        "value": "910px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Ação principal",
+      "kind": "button",
+      "refersTo": "acao-principal",
+      "description": "Ação principal da abertura e dos painéis escuros.",
+      "html": "<a class=\"ds-action\" href=\"#espaco\">Conhecer o apartamento <svg viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 4v15m-6-6 6 6 6-6\"/></svg></a>",
+      "css": ".ds-action { box-sizing: border-box; display: inline-flex; justify-content: space-between; align-items: center; gap: 13px; min-height: 51px; padding: 10px 17px; border: 1px solid transparent; border-radius: 30px; font: 800 .865rem/1.3 var(--body, Manrope, system-ui, sans-serif); text-decoration: none; } .ds-action:focus-visible { outline: 2px solid var(--focus, #167080); outline-offset: 4px; } .ds-action { background: var(--sun, #ffda9d); color: var(--ocean, #082b39); } .ds-action:hover { background: var(--sun-hover, #ffe8bf); }"
+    },
+    {
+      "name": "Ação escura",
+      "kind": "button",
+      "refersTo": "acao-escura",
+      "description": "Botão azul-oceano usado no painel dourado da reserva.",
+      "html": "<button class=\"ds-action\" type=\"button\">Ver datas no Airbnb <svg viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M6 18 18 6M8 6h10v10\"/></svg></button>",
+      "css": ".ds-action { box-sizing: border-box; display: inline-flex; justify-content: space-between; align-items: center; gap: 13px; min-height: 51px; padding: 10px 17px; border: 1px solid transparent; border-radius: 30px; font: 800 .865rem/1.3 var(--body, Manrope, system-ui, sans-serif); text-decoration: none; } .ds-action:focus-visible { outline: 2px solid var(--focus, #167080); outline-offset: 4px; } .ds-action { background: var(--ocean, #082b39); color: var(--light, #f9f4e8); cursor: pointer; } .ds-action:hover { background: var(--lagoon, #164455); }"
+    },
+    {
+      "name": "Ação com contorno sobre linho",
+      "kind": "button",
+      "refersTo": "acao-contorno",
+      "description": "Link de destaque para abrir as fotos.",
+      "html": "<a class=\"ds-action\" href=\"assets/photos/entrada.jpg\">Ver todas as fotos <svg viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 8a1 1 0 0 0-1 1v10a2 2 0 0 0 2 2h11M6 15l4-4 4 3 3-2 3 3M8 5h10a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2z\"/></svg></a>",
+      "css": ".ds-action { box-sizing: border-box; display: inline-flex; justify-content: space-between; align-items: center; gap: 13px; min-height: 51px; padding: 10px 17px; border: 1px solid transparent; border-radius: 30px; font: 800 .865rem/1.3 var(--body, Manrope, system-ui, sans-serif); text-decoration: none; } .ds-action:focus-visible { outline: 2px solid var(--focus, #167080); outline-offset: 4px; } .ds-action { border-color: currentColor; color: var(--ink, #12313b); } .ds-action:hover { background: var(--ink, #12313b); color: var(--light, #f9f4e8); }"
+    },
+    {
+      "name": "Ação com contorno sobre oceano",
+      "kind": "button",
+      "refersTo": "acao-contorno-escura",
+      "description": "Acesso ao apartamento na abertura quando há um link de reserva.",
+      "html": "<a class=\"ds-action\" href=\"#espaco\">Conhecer o apartamento <svg viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 4v15m-6-6 6 6 6-6\"/></svg></a>",
+      "css": ".ds-action { box-sizing: border-box; display: inline-flex; justify-content: space-between; align-items: center; gap: 13px; min-height: 51px; padding: 10px 17px; border: 1px solid transparent; border-radius: 30px; font: 800 .865rem/1.3 var(--body, Manrope, system-ui, sans-serif); text-decoration: none; } .ds-action:focus-visible { outline: 2px solid var(--sun, #ffda9d); outline-offset: 4px; } .ds-action { border-color: var(--light, #f9f4e8); background: var(--ocean, #082b39); color: var(--light, #f9f4e8); cursor: pointer; } .ds-action:hover { background: var(--light, #f9f4e8); color: var(--ocean, #082b39); }"
+    },
+    {
+      "name": "Navegação principal",
+      "kind": "nav",
+      "refersTo": "navegacao",
+      "description": "Links de seção visíveis no cabeçalho.",
+      "html": "<nav class=\"ds-nav\" aria-label=\"Navegação principal\"><a href=\"#espaco\">O apê</a><a href=\"#regiao\">A região</a><a href=\"#localizacao\">Localização</a></nav>",
+      "css": ".ds-nav { display: flex; align-items: center; gap: clamp(16px,3.4vw,48px); background: var(--paper,#f8f3e9); color: var(--ink,#12313b); } .ds-nav a { display: inline-flex; align-items: center; min-height: 44px; color: inherit; font: 700 .875rem/1.65 var(--body,Manrope,system-ui,sans-serif); text-decoration: none; text-underline-offset: .24em; } .ds-nav a:hover { color: var(--focus,#167080); text-decoration: underline; } .ds-nav a:focus-visible { outline: 2px solid var(--focus,#167080); outline-offset: 4px; } @media (max-width: 680px) { .ds-nav { gap: clamp(9px,2.6vw,20px); } .ds-nav a { font-size: .76rem; } }"
+    },
+    {
+      "name": "Cartão da abertura e alternância",
+      "kind": "card",
+      "refersTo": "cartao-abertura",
+      "description": "Foto da sala com acesso ao tour e estado selecionado para Praia ou Apê.",
+      "html": "<div class=\"ds-postcard\"><a class=\"ds-postcard-link\" href=\"#tour\"><img src=\"assets/photos/sala.jpg\" alt=\"\"><span>Veja o apê por dentro <svg viewBox=\"0 0 24 24\" width=\"16\" height=\"16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M6 18 18 6M8 6h10v10\"/></svg></span></a><div class=\"ds-postcard-switch\" role=\"group\" aria-label=\"Alternar foto da abertura\"><button type=\"button\" aria-pressed=\"true\"><svg viewBox=\"0 0 24 24\" width=\"16\" height=\"16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M2 10c3.3 0 3.3-3 6.6-3s3.4 3 6.7 3 3.4-3 6.7-3M2 17c3.3 0 3.3-3 6.6-3s3.4 3 6.7 3 3.4-3 6.7-3\"/></svg> Praia</button><button type=\"button\" aria-pressed=\"false\"><svg viewBox=\"0 0 24 24\" width=\"16\" height=\"16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 21h18M6 21V4h12v17M8 5l7 2v12l-7 2V5Zm4 8h.1\"/></svg> Apê</button></div></div>",
+      "css": ".ds-postcard { display: grid; width: min(100%,260px); padding: 7px; border-radius: 13px; background: var(--paper,#f8f3e9); color: var(--ink,#12313b); box-shadow: 0 12px 30px #051e2980; font-family: var(--body,Manrope,system-ui,sans-serif); } .ds-postcard-link { display: block; color: inherit; text-decoration: none; } .ds-postcard img { display: block; width: 100%; aspect-ratio: 1.46; border-radius: 8px; object-fit: cover; object-position: 50% 70%; } .ds-postcard span { display: flex; align-items: center; justify-content: space-between; gap: 9px; padding: 10px 8px 4px; font-size: .82rem; font-weight: 800; } .ds-postcard-link:hover span { text-decoration: underline; } .ds-postcard-switch { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; margin-top: 7px; padding: 3px; border-radius: 9px; background: #e6ded0; } .ds-postcard-switch button { display: flex; align-items: center; justify-content: center; gap: 4px; min-height: 40px; border: 0; border-radius: 6px; background: transparent; color: inherit; font-family: inherit; font-size: .78rem; font-weight: 800; cursor: pointer; } .ds-postcard-switch button[aria-pressed=true] { background: var(--ocean,#082b39); color: var(--light,#f9f4e8); } .ds-postcard :focus-visible { outline: 2px solid var(--focus,#167080); outline-offset: 4px; } @media (max-width: 680px) { .ds-postcard { width: 100%; } .ds-postcard-link { display: grid; grid-template-columns: 85px minmax(0,1fr); align-items: center; gap: 7px; } .ds-postcard img { aspect-ratio: 1.5; } .ds-postcard span { padding: 5px 8px 5px 4px; } }"
+    },
+    {
+      "name": "Abas dos passeios",
+      "kind": "nav",
+      "refersTo": "aba-regiao-ativa",
+      "description": "Três destinos com miniatura, nome e cidade, com a seleção sobre fundo oceano.",
+      "html": "<div class=\"ds-destination-tabs\" role=\"tablist\" aria-label=\"Passeios no litoral capixaba\"><button type=\"button\" role=\"tab\" aria-selected=\"true\" tabindex=\"0\"><img src=\"assets/regiao/orla.jpg\" alt=\"\"><span>Praia do Morro<small>Guarapari</small></span></button><button type=\"button\" role=\"tab\" aria-selected=\"false\" tabindex=\"-1\"><img src=\"assets/regiao/morro-da-pescaria.jpg\" alt=\"\"><span>Morro da Pescaria<small>Guarapari</small></span></button><button type=\"button\" role=\"tab\" aria-selected=\"false\" tabindex=\"-1\"><img src=\"assets/regiao/morro-do-moreno.jpg\" alt=\"\"><span>Morro do Moreno<small>Vila Velha</small></span></button></div>",
+      "css": ".ds-destination-tabs { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); overflow: hidden; border: 1px solid var(--line,#d1c8b9); border-radius: 12px 12px 0 0; background: var(--paper,#f8f3e9); color: var(--ink,#12313b); } .ds-destination-tabs button { display: flex; align-items: center; justify-content: center; gap: 10px; min-height: 65px; padding: 8px 11px; border: 0; background: transparent; color: inherit; font: 800 .9rem/1.2 var(--body,Manrope,system-ui,sans-serif); text-align: left; cursor: pointer; } .ds-destination-tabs img { flex: none; width: 56px; height: 40px; border-radius: 5px; object-fit: cover; } .ds-destination-tabs small { display: block; margin-top: 3px; font-size: .7rem; font-weight: 600; } .ds-destination-tabs button + button { border-left: 1px solid var(--line,#d1c8b9); } .ds-destination-tabs button[aria-selected=true] { background: var(--ocean,#082b39); color: var(--light,#f9f4e8); } .ds-destination-tabs button[aria-selected=false]:hover { background: #e4eeec; } .ds-destination-tabs button:focus-visible { outline: 2px solid var(--focus,#167080); outline-offset: -5px; } .ds-destination-tabs button[aria-selected=true]:focus-visible { outline-color: var(--sun,#ffda9d); } @media (max-width: 680px) { .ds-destination-tabs button { flex-direction: column; justify-content: flex-start; gap: 5px; min-height: 77px; padding: 6px 3px; font-size: .73rem; text-align: center; } .ds-destination-tabs img { width: calc(100% - 6px); height: 34px; } .ds-destination-tabs small { display: none; } }"
+    },
+    {
+      "name": "Ponto de passagem",
+      "kind": "custom",
+      "refersTo": "ponto-passagem",
+      "description": "Círculo dourado e etiqueta azul-oceano indicam para onde a passagem leva.",
+      "html": "<a class=\"ds-hotspot\" href=\"#tour\"><span class=\"ds-hotspot-dot\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" width=\"17\" height=\"17\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M6 18 18 6M8 6h10v10\"/></svg></span><span class=\"ds-hotspot-label\">Ir à cozinha</span></a>",
+      "css": ".ds-hotspot { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 0 9px 0 0; border-radius: 24px; color: var(--light, #f9f4e8); font: 800 .76rem/1.65 var(--body, Manrope, system-ui, sans-serif); text-decoration: none; } .ds-hotspot-dot { box-sizing: border-box; display: grid; width: 40px; height: 40px; place-items: center; border: 2px solid var(--light, #f9f4e8); border-radius: 50%; background: var(--sun, #ffda9d); color: var(--ocean, #082b39); box-shadow: 0 2px 9px #061c2780; } .ds-hotspot-dot svg { stroke-width: 2; } .ds-hotspot-label { padding: 6px 9px; border-radius: 20px; background: var(--ocean, #082b39); } .ds-hotspot:hover .ds-hotspot-dot, .ds-hotspot:focus-visible .ds-hotspot-dot { background: var(--sun-hover, #ffe8bf); } .ds-hotspot:focus-visible { outline: 2px solid var(--light, #f9f4e8); outline-offset: 4px; box-shadow: 0 0 0 7px var(--ocean, #082b39); }"
+    },
+    {
+      "name": "Seletor de cômodos",
+      "kind": "nav",
+      "refersTo": "seletor-comodo",
+      "description": "Quatro opções lado a lado, com fundo dourado no cômodo selecionado.",
+      "html": "<div class=\"ds-rooms\" role=\"group\" aria-label=\"Escolher cômodo\"><button type=\"button\" aria-pressed=\"true\">Sala</button><button type=\"button\" aria-pressed=\"false\">Cozinha</button><button type=\"button\" aria-pressed=\"false\">Quarto</button><button type=\"button\" aria-pressed=\"false\">Banheiro</button></div>",
+      "css": ".ds-rooms { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); background: var(--ocean, #082b39); } .ds-rooms button { min-height: 60px; padding: 8px; border: 0; background: transparent; color: var(--soft-light, #d0e5e9); font: 800 1rem/1.65 var(--body, Manrope, system-ui, sans-serif); cursor: pointer; } .ds-rooms button + button { border-left: 1px solid var(--dark-line, #527685); } .ds-rooms button[aria-pressed=\"true\"] { background: var(--sun, #ffda9d); color: var(--ocean, #082b39); } .ds-rooms button:not([aria-pressed=\"true\"]):hover { background: var(--lagoon, #164455); color: var(--light, #f9f4e8); } .ds-rooms button:focus-visible { z-index: 1; outline: 2px solid var(--sun, #ffda9d); outline-offset: -5px; } .ds-rooms button[aria-pressed=\"true\"]:focus-visible { outline-color: var(--ocean, #082b39); } @media (max-width: 680px) { .ds-rooms button { min-height: 49px; padding: 3px; font-size: .78rem; } }"
+    },
+    {
+      "name": "Cartão de cômodo",
+      "kind": "card",
+      "refersTo": "cartao-comodo",
+      "description": "A foto, o nome e a seta encaminham ao cômodo no tour.",
+      "html": "<a class=\"ds-room-photo\" href=\"#tour\"><img src=\"assets/photos/mesa.jpg\" alt=\"\"><span class=\"ds-room-label\">Sala <svg viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M6 18 18 6M8 6h10v10\"/></svg></span></a>",
+      "css": ".ds-room-photo { position: relative; display: block; isolation: isolate; overflow: hidden; aspect-ratio: 1.02; border-radius: 14px; background: var(--lagoon, #164455); color: var(--light, #f9f4e8); text-decoration: none; } .ds-room-photo::after { content: ''; position: absolute; inset: 0; background: linear-gradient(0deg,#071f2bee 0%,#071f2b77 28%,#071f2b00 61%); pointer-events: none; } .ds-room-photo img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 65%; transition: transform 450ms var(--ease, cubic-bezier(.2,.75,.24,1)); } .ds-room-photo:hover img, .ds-room-photo:focus-visible img { transform: scale(1.055); } .ds-room-photo:focus-visible { outline: 2px solid var(--sun, #ffda9d); outline-offset: -6px; } .ds-room-label { position: absolute; z-index: 1; left: 18px; right: 16px; bottom: 15px; display: flex; align-items: center; justify-content: space-between; gap: 10px; font: 800 clamp(1.3rem, 2.5vw, 2.55rem)/1.1 var(--display, 'Bricolage Grotesque', system-ui, sans-serif); letter-spacing: -.028em; } .ds-room-label svg { box-sizing: border-box; width: 36px; height: 36px; padding: 8px; border-radius: 50%; background: var(--sun, #ffda9d); color: var(--ocean, #082b39); } @media (prefers-reduced-motion: reduce) { .ds-room-photo img { transition: none; } .ds-room-photo:hover img, .ds-room-photo:focus-visible img { transform: none; } }"
+    }
+  ],
+  "narrative": {
+    "northStar": "Da orla para casa",
+    "overview": "Fotografias reais aproximam a paisagem da Praia do Morro e o interior do apartamento. A alternância entre praia e apê reaparece no ritmo da página, com planos linho para ler sobre a região e fundos azul-oceano para enquadrar a entrada e a visita.\n\nOs títulos grandes alternam a construção firme da sem serifa com o traço fino da serifada. O dourado claro torna visíveis as ações e os pontos de passagem, inclusive sobre as fotografias.",
+    "keyCharacteristics": [
+      "Fotos do litoral e do apartamento com enquadramentos próprios.",
+      "Linho e azul-oceano delimitam as áreas de leitura e visita.",
+      "Dourado claro nas ações prioritárias, nos pontos e na seleção do tour."
+    ],
+    "rules": [
+      {
+        "name": "Regra de foco",
+        "body": "Use azul-petróleo sobre linho e dourado sobre oceano. No seletor de cômodos ativo, o contorno oceano fica por dentro da área dourada.",
+        "section": "colors"
+      },
+      {
+        "name": "Regra de leitura sobre foto",
+        "body": "Concentre o degradê onde há texto e preserve o restante do enquadramento.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do use as fotos do apartamento para os cômodos e as fotos creditadas para apresentar o litoral.",
+      "Do preserve o foco visível sobre superfícies claras, escuras e fotográficas.",
+      "Do mantenha as ações de mídia, mapa e tour acessíveis quando a preferência por movimento reduzido estiver ativa."
+    ],
+    "donts": []
+  }
+}
